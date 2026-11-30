@@ -34,19 +34,28 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Project specific
-*.pkl
-*.pth
+# Credentials and local configuration
 .env
+.env.*
 .env.local
 credentials.json
 firebase-key.json
+*serviceAccount*.json
+*firebase*.json
+google-services.json
 kaggle.json
+*.p12
+*.key
+*.pem
 
 # Data & Models
 data/
+data/raw/
 *.csv
 *.xlsx
+*.mat
+*.pkl
+*.pth
 models/pretrained/
 
 # Kaggle
